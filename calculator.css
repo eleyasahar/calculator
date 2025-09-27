@@ -1,0 +1,75 @@
+/* Background Gradient */
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #6a11cb, #2575fc); /* Purple → Blue gradient */
+  font-family: Arial, sans-serif;
+}
+
+/* Calculator box */
+#calculator {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  width: 260px;
+  text-align: center;
+}
+
+/* Display screen */
+#display {
+  width: 86%;
+  height: 30px;
+  font-size: 1.5rem;
+  text-align: right;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 10px;
+  background: #f0f0f0;
+  box-shadow: inset 2px 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Buttons container */
+.button-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+/* Buttons */
+.button {
+  padding: 15px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 12px;
+  background: #2575fc;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+/* Hover effect */
+.button:hover {
+  background: #1a5ed9;
+  transform: scale(1.05);
+}
+
+/* Special styling for 'C' and '=' */
+.button:nth-child(1) {
+  background: #ff4d4d;
+}
+.button:nth-child(1):hover {
+  background: #cc0000;
+}
+
+.button:nth-child(17) {
+  background: #28a745;
+}
+.button:nth-child(17):hover {
+  background: #1e7e34;
+}
